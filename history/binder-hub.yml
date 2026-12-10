@@ -1,7 +1,7 @@
 url: https://binderhub.cloud.e-infra.cz/
-status: up
-code: 200
-responseTime: 2492
-lastUpdated: 2026-12-10T11:10:40.904Z
+status: down
+code: 503
+responseTime: 366
+lastUpdated: 2026-12-10T21:06:19.273Z
 startTime: 2022-04-19T20:54:22.000Z
 generator: Upptime <https://github.com/upptime/upptime>
